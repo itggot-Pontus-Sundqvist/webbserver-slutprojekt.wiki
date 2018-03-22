@@ -5,3 +5,11 @@ Jag jobbade på projektplanen idag. Jag beskrev själva produkten, funktionalite
 Inte så mycket, det var inte så komplicerade saker jag gjorde idag.
 ### Vad ska du göra nästa gång?
 Jag ska beskriva mapp- och filstrukturen, skapa ett ER-diagram för databasen och beskriva projektet mer detaljerat. Att beskriva mapp- och filstrukturen kan vara komplicerat eftersom att jag inte har börjat med själva projektet än. Jag ska också skapa själva databasen nästa gång.
+
+## 2018-03-22 - Lektion 2
+### Vad har du ändrat/lagt till?
+Jag har gjort ett ER-diagram och skapat databasen. Jag har också implementerat konton, möjligheten att skapa inlägg, och att se inlägg från en specifik användare.
+### Vad stötte du på för problem?
+Jag vet inte hur jag ska lösa mängden inlägg som man ska kunna se på en enda sida. Just nu visar jag bara de 10 senaste inläggen men man skulle kunna ha en knapp för att visa äldre inlägg.
+### Vad ska du göra nästa gång?
+Jag ska implementera att följa andra personer, och att kunna "like-a" inlägg.
