@@ -13,3 +13,11 @@ Jag har gjort ett ER-diagram och skapat databasen. Jag har också implementerat 
 Jag vet inte hur jag ska lösa mängden inlägg som man ska kunna se på en enda sida. Just nu visar jag bara de 10 senaste inläggen men man skulle kunna ha en knapp för att visa äldre inlägg.
 ### Vad ska du göra nästa gång?
 Jag ska implementera att följa andra personer, och att kunna "like-a" inlägg.
+
+## 2018-03-29 - Lektion 3
+### Vad har du ändrat/lagt till?
+Jag har implementerat att kunna like-a inlägg och följa användare. Det visas också nu under inlägg vilka som har like-at det.
+### Vad stötte du på för problem?
+Jag hade ett problem att man kunde like-a inlägg flera gånger men det fixade jag. Det hände också att jag blandade ihop variabler ibland men det var lätt märkt.
+### Vad ska du göra nästa gång?
+Nästa gång ska jag skapa sidor där man kan se listor på de man följer och vilka inlägg man har gillat.
