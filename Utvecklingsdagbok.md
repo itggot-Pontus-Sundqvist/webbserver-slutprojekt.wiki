@@ -21,3 +21,12 @@ Jag har implementerat att kunna like-a inlägg och följa användare. Det visas 
 Jag hade ett problem att man kunde like-a inlägg flera gånger men det fixade jag. Det hände också att jag blandade ihop variabler ibland men det var lätt märkt.
 ### Vad ska du göra nästa gång?
 Nästa gång ska jag skapa sidor där man kan se listor på de man följer och vilka inlägg man har gillat.
+
+
+## 2018-04-12 - Lektion 3
+### Vad har du ändrat/lagt till?
+Jag har lagt till möjligheten att ångra en like, ångra en follow, lista alla man follow-ar, lista alla inlägg man likat och logga ut. Jag har också börjat göra så att vyerna ser lite mer ut som mina skisser.
+### Vad stötte du på för problem?
+Min app.rb börjar bli lite stor så att hålla koll på allting börjar bli lite jobbigt. Det blir helt enkelt lite svårt att hålla koll på allt.
+### Vad ska du göra nästa gång?
+Nästa gång ska jag fortsätta jobba med css. Jag skulle också kunna testa lite med moduler om jag blir trött på css.
