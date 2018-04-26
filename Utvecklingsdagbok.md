@@ -22,7 +22,7 @@ Jag hade ett problem att man kunde like-a inlägg flera gånger men det fixade j
 ### Vad ska du göra nästa gång?
 Nästa gång ska jag skapa sidor där man kan se listor på de man följer och vilka inlägg man har gillat.
 
-## 2018-04-12 - Lektion 3
+## 2018-04-12 - Lektion 4
 ### Vad har du ändrat/lagt till?
 Jag har lagt till möjligheten att ångra en like, ångra en follow, lista alla man follow-ar, lista alla inlägg man likat och logga ut. Jag har också börjat göra så att vyerna ser lite mer ut som mina skisser.
 ### Vad stötte du på för problem?
@@ -30,10 +30,18 @@ Min app.rb börjar bli lite stor så att hålla koll på allting börjar bli lit
 ### Vad ska du göra nästa gång?
 Nästa gång ska jag fortsätta jobba med css. Jag skulle också kunna testa lite med moduler om jag blir trött på css.
 
-## 2018-04-19 - Lektion 4
+## 2018-04-19 - Lektion 5
 ### Vad har du ändrat/lagt till?
 Jag har mest jobbat med css så att webbsidan är mer användbar och så att det är enklare att navigera mellan de olika vyerna.
 ### Vad stötte du på för problem?
 Cssen är inte alltid så intuitivt som divs med 100% width som kan bli större än skärmens width. Men det var inte så svårt att lösa eftersom att det är lätt att googla fram lösningar på css-problem.
 ### Vad ska du göra nästa gång?
 Nu när det ser finare ut ska jag implementera en lista på alla inlägg från alla man följer.
+
+## 2018-04-26 - Lektion 6
+### Vad har du ändrat/lagt till?
+Jag har implementerat möjligheten att se en samling av alla inlägg från de man följer. Jag fixade också några 
+### Vad stötte du på för problem?
+Min kod känns inte så robust just nu. Om man går in på sidor när man inte är inloggad kommer det säkert ske fel.
+### Vad ska du göra nästa gång?
+Försöka hantera fler edge-cases och göra listor av användare finare.
