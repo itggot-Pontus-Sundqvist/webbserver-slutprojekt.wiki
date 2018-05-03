@@ -40,8 +40,16 @@ Nu när det ser finare ut ska jag implementera en lista på alla inlägg från a
 
 ## 2018-04-26 - Lektion 6
 ### Vad har du ändrat/lagt till?
-Jag har implementerat möjligheten att se en samling av alla inlägg från de man följer. Jag fixade också några 
+Jag har implementerat möjligheten att se en samling av alla inlägg från de man följer.
 ### Vad stötte du på för problem?
 Min kod känns inte så robust just nu. Om man går in på sidor när man inte är inloggad kommer det säkert ske fel.
 ### Vad ska du göra nästa gång?
 Försöka hantera fler edge-cases och göra listor av användare finare.
+
+## 2018-05-03 - Lektion 7
+### Vad har du ändrat/lagt till?
+Jag har lagt till möjligheten att ta bort inlägg och gjort css:en bättre. Jag hade också tid att jobba lite på strukturen av koden men det finns fortfarande mer jobb att göra med det.
+### Vad stötte du på för problem?
+Det gick ganska lugnt denna lektionen. Jag var lite förvirrad först eftersom att jag var mitt i att implementera möjligheten att ta bort inlägg förra lektionen, men nu hade jag glömt vad jag höll på med.
+### Vad ska du göra nästa gång?
+Det är ingen nästa gång, men om det var det skulle jag kommentera mer i koden. (Det kanske finns risk att användares inlägg kan innehålla kod, men det verkar bli escaped.)
